@@ -1,4 +1,4 @@
-# 📊 Data Visualization Portfolio — MIS 446
+# 📊 Data Visualization Portfolio - MIS 446
 
 > Coursework from **MIS 446 – Data Visualization** at Becamex Business School, Eastern International University (EIU), Quarter 3, 2025–2026.
 
