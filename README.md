@@ -1,7 +1,6 @@
 # 📊 Data Visualization Portfolio — MIS 446
 
 > Coursework from **MIS 446 – Data Visualization** at Becamex Business School, Eastern International University (EIU), Quarter 3, 2025–2026.
-> Lecturers: Mr. Nguyen Dang Minh Cuong & Mr. Nguyen Tien Phat
 
 This repository contains two projects:
 
@@ -12,7 +11,7 @@ This repository contains two projects:
 
 ---
 
-## 🧑‍💻 Project 1 — Shopify Chart Critique & Redesign *(Individual)*
+## 🧑‍💻 Project 1 - Shopify Chart Critique & Redesign *(Individual)*
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thanquengoc/Data_Visualization/blob/main/MIS_446__2232300060_Than_Que_Ngoc.ipynb)
 
@@ -64,7 +63,7 @@ Critique a published chart on **Shopify's global merchant distribution (2024)** 
 
 ---
 
-## 👥 Project 2 — Job Market & AI Analysis Dashboard *(Group)*
+## 👥 Project 2 - Job Market & AI Analysis Dashboard *(Group)*
 
 **Team (Group C):** Than Que Ngoc · Van Vu Quynh Nhu · Tang So Han
 
@@ -99,7 +98,7 @@ Since 2024, AI and automation have rapidly changed the future of work. The dashb
 
 ### Dashboard
 
-#### Page 1 — Market Overview
+#### Page 1 - Market Overview
 <p align="center">
   <img src="images/group/dashboard_p1_market_overview.png" width="850" alt="Dashboard page 1: Market Overview">
 </p>
@@ -110,7 +109,7 @@ Since 2024, AI and automation have rapidly changed the future of work. The dashb
 - The **Americas** has fewer openings (38M) but pays $106K, 34% above the average.
 - Within APAC, **Western Pacific** pays 18% above average, so large regions need sub-regional analysis.
 
-#### Page 2 — AI Impact
+#### Page 2 - AI Impact
 <p align="center">
   <img src="images/group/dashboard_p2_ai_impact.png" width="850" alt="Dashboard page 2: AI Impact">
 </p>
@@ -119,7 +118,7 @@ Since 2024, AI and automation have rapidly changed the future of work. The dashb
 - **More experience does not always mean safer.** In Finance/Legal, risk rises at senior levels (58.34%) because formulaic contract review is easy for AI. In IT/Creative, risk falls at executive level (49.25%) thanks to strategic thinking and emotional intelligence.
 - **No "safe zone" for poorer countries:** the USA and India differ by only ~1% in automation risk.
 
-#### Page 3 — Future-Proof
+#### Page 3 - Future-Proof
 <p align="center">
   <img src="images/group/dashboard_p3_future_proof.png" width="850" alt="Dashboard page 3: Future-Proof">
 </p>
